@@ -1,0 +1,36 @@
+Nadia Skills (nadia-skills)
+Copyright 2026 Miller Software Solutions LLC
+
+This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+================================================================================
+Third-Party & Upstream Attributions
+================================================================================
+
+1. Scientific Skills (Biology, Genomics, Chemistry, Scientific Literature, and
+   Regulatory)
+
+   Directories:
+     - skills/biology/*
+     - skills/genomics/*
+     - skills/chemistry/*
+     - skills/scientific-literature/*
+     - skills/regulatory/*
+
+   Copyright 2026 Google LLC
+   Licensed under the Apache License, Version 2.0
+   (http://www.apache.org/licenses/LICENSE-2.0)
+
+   Modifications (Apache 2.0 Section 4(b)):
+   - Each SKILL.md file was modified by Miller Software Solutions LLC to add
+     agentskills.io / N.A.D.I.A. YAML frontmatter metadata and a Nadia runtime
+     execution path note (`executeSessionCommand` / `~/.nadia/skills/...`).
+   - Bundled Python scripts, reference files, and original copyright/license
+     headers are retained unmodified.
+   - This redistribution is independent and is not endorsed by or affiliated
+     with Google LLC or Google DeepMind.
+
+   Third-Party Data, API, and Model Terms:
+   - External databases, APIs, and model weights queried by these skills are
+     governed by their own respective licenses and terms of use. See
+     SKILL_LICENSES.md for upstream reference URLs.
