@@ -7,30 +7,58 @@ This repository is licensed under the Apache License, Version 2.0 (see LICENSE).
 Third-Party & Upstream Attributions
 ================================================================================
 
-1. Scientific Skills (Biology, Genomics, Chemistry, Scientific Literature, and
-   Regulatory)
+1. Google LLC — Scientific, Cloud, AI, Security & Prerequisite Agent Skills
+   Sources:
+     - Antigravity Science Plugins (structural-biology, genomics, chemistry,
+       scientific-literature)
+     - https://github.com/google/skills
 
    Directories:
-     - skills/biology/*
-     - skills/genomics/*
-     - skills/chemistry/*
-     - skills/scientific-literature/*
-     - skills/regulatory/*
+     - skills/biology/*, skills/genomics/*, skills/chemistry/*,
+       skills/scientific-literature/*, skills/regulatory/*
+     - skills/cloud/*, skills/system/uv, skills/system/credentials
+     - skills/security/secops-*, skills/security/google-cloud-scc-*
+     - skills/development/gemini-*, skills/development/sign-in-with-google-web,
+       skills/development/dpop-adoption
+     - skills/productivity/google-analytics-*
 
    Copyright 2026 Google LLC
    Licensed under the Apache License, Version 2.0
    (http://www.apache.org/licenses/LICENSE-2.0)
 
    Modifications (Apache 2.0 Section 4(b)):
-   - Each SKILL.md file was modified by Miller Software Solutions LLC to add
-     agentskills.io / N.A.D.I.A. YAML frontmatter metadata and a Nadia runtime
-     execution path note (`executeSessionCommand` / `~/.nadia/skills/...`).
-   - Bundled Python scripts, reference files, and original copyright/license
-     headers are retained unmodified.
-   - This redistribution is independent and is not endorsed by or affiliated
-     with Google LLC or Google DeepMind.
+   - SKILL.md files were modified by Miller Software Solutions LLC to add
+     agentskills.io / N.A.D.I.A. YAML frontmatter metadata and runtime path
+     notes (`executeSessionCommand` / `~/.nadia/skills/...`).
+   - Bundled scripts, references, and original copyright/license headers are
+     retained unmodified.
+   - Independent redistribution; not affiliated with or endorsed by Google LLC
+     or Google DeepMind.
+   - Upstream database, API, and model terms of use apply separately (see
+     SKILL_LICENSES.md).
 
-   Third-Party Data, API, and Model Terms:
-   - External databases, APIs, and model weights queried by these skills are
-     governed by their own respective licenses and terms of use. See
-     SKILL_LICENSES.md for upstream reference URLs.
+2. Anthropic, PBC — Official Agent Skills
+   Source: https://github.com/anthropics/skills
+
+   Directories:
+     - skills/productivity/pdf, skills/productivity/docx,
+       skills/productivity/xlsx, skills/productivity/pptx,
+       skills/productivity/doc-coauthoring, skills/productivity/internal-comms
+     - skills/development/mcp-builder, skills/development/webapp-testing,
+       skills/development/claude-api, skills/development/web-artifacts-builder
+     - skills/design/* (frontend-design, canvas-design, brand-guidelines,
+       theme-factory, algorithmic-art, slack-gif-creator)
+     - skills/collaboration/discernment-nudge
+
+   Copyright Anthropic, PBC
+   Licensed under the Apache License, Version 2.0
+   (http://www.apache.org/licenses/LICENSE-2.0)
+
+   Modifications (Apache 2.0 Section 4(b)):
+   - SKILL.md files were modified by Miller Software Solutions LLC to add
+     agentskills.io / N.A.D.I.A. YAML frontmatter metadata and runtime path
+     notes (`executeSessionCommand` / `~/.nadia/skills/...`).
+   - Bundled scripts, references, templates, and LICENSE.txt files are
+     retained unmodified.
+   - Independent redistribution; not affiliated with or endorsed by Anthropic,
+     PBC.

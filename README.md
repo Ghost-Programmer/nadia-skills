@@ -17,7 +17,7 @@ All skills in this repository adhere to the **open [agentskills.io](https://agen
 
 ## 📂 Repository Structure
 
-Skills are organized into 12 domain category directories under `./skills/`:
+Skills are organized into domain category directories under `./skills/`:
 
 ```text
 nadia-skills/
@@ -84,7 +84,16 @@ nadia-skills/
     │   ├── earthquakes-hazards/                # USGS real-time global earthquakes & river/stream water gauges
     │   │   ├── SKILL.md
     │   │   └── scripts/usgs_hazards.py
+    │   ├── field-geology-companion/            # ICS geologic time scale, strike/dip calculators & NOAA declination
+    │   │   ├── SKILL.md
+    │   │   └── scripts/field_geology.py
     │   ├── flight-tracker/SKILL.md             # Single-target aircraft/satellite tracking with auto-pan World Map
+    │   ├── fossils-paleobiology/               # Paleobiology Database (PBDB) fossil occurrences, taxa & strata
+    │   │   ├── SKILL.md
+    │   │   └── scripts/pbdb_query.py
+    │   ├── geologic-maps/                      # Macrostrat bedrock geology, formations, lithology & strat columns
+    │   │   ├── SKILL.md
+    │   │   └── scripts/macrostrat_query.py
     │   ├── location/                           # Coordinates, reverse geocoding, and place resolution
     │   │   ├── SKILL.md
     │   │   └── scripts/geocoding.py
@@ -92,10 +101,20 @@ nadia-skills/
     │   ├── maritime-ais/                       # AIS Trail & Digitraffic live marine vessel MMSI tracking
     │   │   ├── SKILL.md
     │   │   └── scripts/maritime_ais.py
+    │   ├── minerals-rocks/                     # Offline 66-mineral ID, Mindat API, USGS MRDS & rock ID keys
+    │   │   ├── SKILL.md
+    │   │   ├── references/rock_mineral_id_key.md
+    │   │   └── scripts/mineral_lookup.py
     │   ├── national-parks/                     # US National Park Service (NPS) alerts, campgrounds & iNaturalist
     │   │   ├── SKILL.md
     │   │   └── scripts/parks_wildlife.py
     │   ├── satellite/SKILL.md                  # N2YO orbital satellite pass predictions and live tracking
+    │   ├── terrain-soils/                      # USGS EPQS lidar elevation profiles & USDA NRCS Soil Data Access
+    │   │   ├── SKILL.md
+    │   │   └── scripts/terrain_soil.py
+    │   ├── volcano-hazards/                    # USGS Volcano HANS alert levels, aviation codes & CAP notices
+    │   │   ├── SKILL.md
+    │   │   └── scripts/volcano_monitor.py
     │   └── weather/                            # Real-time Open-Meteo weather telemetry, forecasts & alerts
     │       ├── SKILL.md
     │       └── scripts/weather.py
@@ -113,6 +132,25 @@ nadia-skills/
     │   └── ytmusic/                            # YouTube Music search, playback, and playlist management
     │       ├── SKILL.md
     │       └── scripts/ytmusic_cli.py
+    ├── medical/
+    │   ├── dailymed-labels/                    # NLM DailyMed FDA SPL package inserts, boxed warnings & media
+    │   │   ├── SKILL.md
+    │   │   └── scripts/dailymed_lookup.py
+    │   ├── drug-interactions/                  # Multi-layer FDA SPL drug-drug, duplicate therapy & allergy checks
+    │   │   ├── SKILL.md
+    │   │   └── scripts/interaction_check.py
+    │   ├── medication-cabinet/                 # Personal med list manager, refill alerts, FDA recalls & visit export
+    │   │   ├── SKILL.md
+    │   │   └── scripts/med_cabinet.py
+    │   ├── patient-drug-guide/                 # MedlinePlus Connect plain-language guides, CMS NADAC pricing & generics
+    │   │   ├── SKILL.md
+    │   │   └── scripts/patient_drug_guide.py
+    │   ├── pill-identifier/                    # Pill imprint/color/shape lookup & 10/11-digit NDC resolution
+    │   │   ├── SKILL.md
+    │   │   └── scripts/pill_id.py
+    │   └── rxnorm-lookup/                      # NLM RxNorm & RxClass normalization (RxCUI, NDC, ATC/EPC/VA)
+    │       ├── SKILL.md
+    │       └── scripts/rxnorm_lookup.py
     ├── productivity/
     │   ├── brief/SKILL.md                      # Daily intelligence brief persistence, synthesis, and anti-duplication
     │   ├── calendar/SKILL.md                   # Google Calendar scheduling, conflict checks & pre-meeting alarms
@@ -143,6 +181,21 @@ nadia-skills/
     │   ├── dossier/                            # Comprehensive subject investigations & dossier compilation
     │   │   ├── SKILL.md
     │   │   └── scripts/dossier_helper.py
+    │   ├── historical-chronology/              # Julian/Gregorian calendars, tombstone age, US CPI & archival citations
+    │   │   ├── SKILL.md
+    │   │   └── scripts/chronology_tool.py
+    │   ├── historical-gazetteer/               # Pleiades, World Historical Gazetteer & Wikidata historic place mapping
+    │   │   ├── SKILL.md
+    │   │   └── scripts/historical_gazetteer.py
+    │   ├── loc-collections-maps/               # Library of Congress historic maps, photos, manuscripts & collections
+    │   │   ├── SKILL.md
+    │   │   └── scripts/loc_collections.py
+    │   ├── museum-cultural-archives/           # Met Museum, DPLA & Smithsonian Open Access primary source archives
+    │   │   ├── SKILL.md
+    │   │   └── scripts/museum_archives.py
+    │   ├── national-archives/                  # US National Archives (NARA) Catalog API v2 records & transcriptions
+    │   │   ├── SKILL.md
+    │   │   └── scripts/nara_search.py
     │   ├── news-wire/                          # HackerNews, NewsData.io & GNews breaking news & tech wire search
     │   │   ├── SKILL.md
     │   │   └── scripts/news_wire.py
@@ -150,6 +203,34 @@ nadia-skills/
     │   └── wikipedia-wikidata/                 # Wikipedia articles/summaries, On This Day & Wikidata entities
     │       ├── SKILL.md
     │       └── scripts/wiki_lookup.py
+    ├── scouting/
+    │   ├── campout-logistics/                  # Patrol packing lists, menus, duty rosters & Recreation.gov campsites
+    │   │   ├── SKILL.md
+    │   │   └── scripts/campout_planner.py
+    │   ├── eagle-project-planner/              # Eagle Scout Service Project workbook templates, BOM & timelines
+    │   │   ├── SKILL.md
+    │   │   ├── assets/eagle_workbook_template.md
+    │   │   └── scripts/project_budget.py
+    │   ├── merit-badge-advisor/                # Merit badge catalog, 14 Eagle slots audit & troop cohort matching
+    │   │   ├── SKILL.md
+    │   │   ├── references/merit_badges_catalog.json
+    │   │   └── scripts/badge_matcher.py
+    │   ├── scoutcraft-field-guide/             # Knots, lashings, compass bearing/declination & EDGE clinic plans
+    │   │   ├── SKILL.md
+    │   │   ├── references/scoutcraft_skills.md
+    │   │   └── scripts/orienteering_calc.py
+    │   ├── scouting-advancement/               # Scoutbook CSV/PDF parsing, rank audits & time-gated clock tracking
+    │   │   ├── SKILL.md
+    │   │   ├── references/rank_requirements.json
+    │   │   └── scripts/scoutbook_parser.py
+    │   ├── scouting-safety/                    # Guide to Safe Scouting SAFE audits, weather risk & AHMR checks
+    │   │   ├── SKILL.md
+    │   │   ├── references/guide_to_safe_scouting.md
+    │   │   └── scripts/safety_checklist.py
+    │   └── troop-program-planner/              # 7-part meeting plans, PLC agendas, Courts of Honor & BoR prompts
+    │       ├── SKILL.md
+    │       ├── assets/troop_meeting_template.md
+    │       └── scripts/program_calendar.py
     ├── system/
     │   ├── datetime/SKILL.md                   # System clock, timezone awareness, and ISO-8601 timestamping
     │   ├── docker/SKILL.md                     # Docker container, image, volume, and network lifecycle management
@@ -200,12 +281,18 @@ nadia-skills/
 | **geo** | `alltrails` | `AllTrailsSkill` | `executeSessionCommand` | Trail discovery, distance/elevation analysis, and outdoor trek matching. |
 | **geo** | `aviation` | `AviationSkill` | `trackPlanes`, `startContinuousPlaneTracking`, `stopContinuousPlaneTracking`, `getPlaneTrackingStatus` | Regional live aircraft radar sweeps via OpenSky Network. |
 | **geo** | `earthquakes-hazards` | `EarthquakesHazardsSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/usgs_hazards.py` | Real-time global USGS earthquakes and US river/stream gauges with World Map plotting. |
+| **geo** | `field-geology-companion` | `FieldGeologyCompanionSkill` | `executeSessionCommand`, `scripts/field_geology.py` (`nadia.prop.noaa.geomagApiKey`) | Offline ICS geologic time scale, structural strike/dip calculators, NOAA declination, and outcrop logs. |
 | **geo** | `flight-tracker` | `FlightTrackerSkill` | `trackFlight`, `stopTrackingFlight`, `getTrackedFlightStatus`, `recenterOnTrackedFlight`, `centerMap`, `setMapView`, `storeBriefEntry` | Single-target aircraft/satellite lock, 18% viewport edge auto-recentering, and FAA registry briefings. |
+| **geo** | `fossils-paleobiology` | `FossilsPaleobiologySkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/pbdb_query.py` | Paleobiology Database (PBDB) fossil occurrences, extinct taxa, strata, and geologic intervals. |
+| **geo** | `geologic-maps` | `GeologicMapsSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/macrostrat_query.py` | Macrostrat bedrock geology, formations, lithologies, and stratigraphic columns with World Map plotting. |
 | **geo** | `location` | `LocationSkill` | `getGeoLocation`, `executeSessionCommand`, `scripts/geocoding.py` | Coordinate resolution, IP geolocation, and reverse geocoding. |
 | **geo** | `map` | `MapSkill` | `centerMap`, `setMapView`, `showMap`, `clearMap` | Interactive World Map viewport control and geospatial plotting. |
 | **geo** | `maritime-ais` | `MaritimeAisSkill` | `showMap`, `setMapNauticalView`, `plotObject`, `scripts/maritime_ais.py` (`nadia.prop.aistrail.apiKey`) | Live marine vessel MMSI tracking, SOG/COG telemetry, and OpenSeaMap plotting. |
+| **geo** | `minerals-rocks` | `MineralsRocksSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/mineral_lookup.py` (`nadia.prop.mindat.apiKey`) | Offline 66-mineral identifier, rock/mineral field keys, Mindat API, and USGS MRDS localities. |
 | **geo** | `national-parks` | `NationalParksSkill` | `showMap`, `setFlag`, `scripts/parks_wildlife.py` (`nadia.prop.nps.apiKey`) | US National Park Service alerts, trail closures, campgrounds, and iNaturalist wildlife sightings. |
 | **geo** | `satellite` | `SatelliteSkill` | `trackSatellites`, `startContinuousSatelliteTracking`, `stopContinuousSatelliteTracking`, `getSatelliteTrackingStatus` | N2YO orbital satellite tracking and pass predictions. |
+| **geo** | `terrain-soils` | `TerrainSoilsSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/terrain_soil.py` | USGS EPQS lidar elevation profiles and USDA NRCS Soil Data Access (SSURGO/STATSGO) soil taxonomy. |
+| **geo** | `volcano-hazards` | `VolcanoHazardsSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/volcano_monitor.py` | USGS Volcano HANS elevated alerts, aviation color codes, observatory notices, and World Map plotting. |
 | **geo** | `weather` | `WeatherSkill` | `weather`, `executeSessionCommand`, `scripts/weather.py` | Live meteorological conditions, multi-day forecasts, and storm alerts. |
 | **hardware** | `bambu` | `BambuSkill` | `listPrinters`, `getPrinterStats`, `startPrinterMonitor`, `startPrintJob`, `pausePrintJob`, `resumePrintJob`, `stopPrintJob` | Bambu Lab 3D printer telemetry, job control, HMS diagnostics, and zero-trust guard. |
 | **hardware** | `camera` | `CameraSkill` | `listCameras`, `discoverCameras`, `connectCamera`, `disconnectCamera`, `takePhoto`, `startRecording`, `stopRecording`, `openCameraViewer` | USB/IP/ONVIF and Bambu 3D printer chamber camera streaming and captures (`~/.nadia/captures`). |
@@ -213,6 +300,12 @@ nadia-skills/
 | **hardware** | `plaud` | `PlaudSkill` | `executeSessionCommand`, `scripts/plaud_cli.py` | Plaud Note voice recording synchronization, transcription, and summaries. |
 | **media** | `wordpress` | `WordpressSkill` | `getWordpressSitesList`, `publishWordpressPost`, `scripts/wordpress_api.py` | Multi-site WordPress article publishing and media management. |
 | **media** | `ytmusic` | `YouTubeMusicSkill` | `executeSessionCommand`, `scripts/ytmusic_cli.py` | YouTube Music search, track playback, and playlist curation. |
+| **medical** | `dailymed-labels` | `DailymedLabelsSkill` | `executeSessionCommand`, `scripts/dailymed_lookup.py` | Official FDA SPL package inserts, boxed warnings, dosing, contraindications, and media via DailyMed v2. |
+| **medical** | `drug-interactions` | `DrugInteractionsSkill` | `executeSessionCommand`, `scripts/interaction_check.py` (`nadia.prop.openfda.apiKey`) | Multi-layer drug-drug interaction, duplicate therapy class, and allergy cross-reactivity screening via RxNorm/RxClass/openFDA SPL. |
+| **medical** | `medication-cabinet` | `MedicationCabinetSkill` | `executeSessionCommand`, `storeBriefEntry`, `searchMemory`, `saveMemory`, `scripts/med_cabinet.py` | Local medication list management, refill reminders, live FDA recall checks, and doctor-visit Markdown export. |
+| **medical** | `patient-drug-guide` | `PatientDrugGuideSkill` | `executeSessionCommand`, `scripts/patient_drug_guide.py` | Plain-language MedlinePlus Connect drug guides, CMS Medicaid NADAC pricing benchmarks, and generic equivalents. |
+| **medical** | `pill-identifier` | `PillIdentifierSkill` | `executeSessionCommand`, `scripts/pill_id.py` (`nadia.prop.openfda.apiKey`) | Pill identification by imprint/color/shape and 10/11-digit NDC resolution via openFDA, DailyMed, and RxNorm. |
+| **medical** | `rxnorm-lookup` | `RxnormLookupSkill` | `executeSessionCommand`, `scripts/rxnorm_lookup.py` | NLM RxNorm & RxClass normalization between brand/generic names, active ingredients, RxCUI, NDC, and drug classes. |
 | **productivity** | `brief` | `BriefSkill` | `storeBriefEntry`, `appendBriefEntry`, `getBriefEntries`, `deleteBriefEntry`, `clearBriefEntries` | Persistent daily brief logging, categorization, and anti-duplication cleanup. |
 | **productivity** | `calendar` | `CalendarSkill` | `executeSessionCommand` (`gws calendar`) | Google Calendar event scheduling, free/busy checks, and pre-meeting alarms. |
 | **productivity** | `contacts` | `ContactsSkill` | `executeSessionCommand` (`gws people`) | Google Contacts lookup and VIP contact synchronization. |
@@ -230,9 +323,21 @@ nadia-skills/
 | **research** | `chronicling-america` | `ChroniclingAmericaSkill` | `executeSessionCommand`, `scripts/historical_archive.py` | Library of Congress Chronicling America historic US newspapers (1770–1963) & Internet Archive search. |
 | **research** | `database` | `DatabaseSkill` | `executeSqlQuery`, `listDatabaseTables`, `describeDatabaseTable` | Relational & PGVector database schema inspection and read-only SQL queries. |
 | **research** | `dossier` | `DossierSkill` | `executeSessionCommand`, `searchMemory`, `saveMemory`, `scripts/dossier_helper.py` | Deep-dive subject dossiers stored in `~/.nadia/session/brain/`. |
+| **research** | `historical-chronology` | `HistoricalChronologySkill` | `executeSessionCommand`, `scripts/chronology_tool.py` | Julian/Gregorian calendar conversion, tombstone birth-date math, US CPI inflation (1774–2026), regnal years, and archival citations. |
+| **research** | `historical-gazetteer` | `HistoricalGazetteerSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/historical_gazetteer.py` | Ancient and historic place-name geocoding via Pleiades, World Historical Gazetteer, and Wikidata with World Map plotting. |
+| **research** | `loc-collections-maps` | `LocCollectionsMapsSkill` | `executeSessionCommand`, `scripts/loc_collections.py` | Keyless Library of Congress historic maps (Sanborn, Civil War), photographs, manuscripts, and collections search. |
+| **research** | `museum-cultural-archives` | `MuseumCulturalArchivesSkill` | `executeSessionCommand`, `scripts/museum_archives.py` (`nadia.prop.dpla.apiKey`, `nadia.prop.smithsonian.apiKey`) | Cross-institutional primary source and artifact discovery across Met Museum (keyless), DPLA, and Smithsonian Open Access. |
+| **research** | `national-archives` | `NationalArchivesSkill` | `executeSessionCommand`, `scripts/nara_search.py` (`nadia.prop.nara.apiKey`) | US National Archives (NARA) Catalog API v2 federal records, census schedules, military files, and transcriptions. |
 | **research** | `news-wire` | `NewsWireSkill` | `executeSessionCommand`, `scripts/news_wire.py` (`nadia.prop.newsdata.apiKey`, `nadia.prop.gnews.apiKey`) | Breaking news and tech wire stories via HackerNews, NewsData.io, and GNews. |
 | **research** | `web-research` | `WebResearchSkill` | `executeSessionCommand`, `searchMemory`, `saveMemory`, `storeBriefEntry` | Multi-source web research, cross-verification, and cited summaries. |
 | **research** | `wikipedia-wikidata` | `WikipediaWikidataSkill` | `executeSessionCommand`, `scripts/wiki_lookup.py` | Wikipedia article summaries, searches, On This Day events, and Wikidata Q-ID lookups. |
+| **scouting** | `campout-logistics` | `CampoutLogisticsSkill` | `showMap`, `setFlag`, `executeSessionCommand`, `scripts/campout_planner.py` (`nadia.prop.recreationgov.apiKey`) | Patrol packing lists, scaled menus & budgets, rotating duty rosters, and Recreation.gov RIDB campsite discovery. |
+| **scouting** | `eagle-project-planner` | `EagleProjectPlannerSkill` | `executeSessionCommand`, `startProject`, `stopProject`, `scripts/project_budget.py` | Eagle Scout Service Project workbook initialization, BOM/volunteer hour budgeting, and backward-planned timelines. |
+| **scouting** | `merit-badge-advisor` | `MeritBadgeAdvisorSkill` | `executeSessionCommand`, `scripts/badge_matcher.py` | Structured merit badge catalog, 14 Eagle-required slot audits, Eagle Palms calculations, and troop clinic cohorts. |
+| **scouting** | `scoutcraft-field-guide` | `ScoutcraftFieldGuideSkill` | `executeSessionCommand`, `scripts/orienteering_calc.py` (`nadia.prop.noaa.geomagApiKey`) | Knots, lashings, compass bearings, NOAA magnetic declination, pace counts, and EDGE instruction clinic plans. |
+| **scouting** | `scouting-advancement` | `ScoutingAdvancementSkill` | `executeSessionCommand`, `startProject`, `stopProject`, `scripts/scoutbook_parser.py` | Scoutbook CSV/PDF parsing, Scout-to-Eagle rank audits, 18th-birthday cutoffs, and time-gated requirement clocks. |
+| **scouting** | `scouting-safety` | `ScoutingSafetySkill` | `executeSessionCommand`, `scripts/safety_checklist.py` | Guide to Safe Scouting SAFE Checklist audits, YPT/two-deep leadership checks, NOAA heat/wind-chill risk, and AHMR tracking. |
+| **scouting** | `troop-program-planner` | `TroopProgramPlannerSkill` | `executeSessionCommand`, `scripts/program_calendar.py` | 7-part Scouts BSA meeting plans, PLC agendas, Court of Honor scripts, and rank-tailored Board of Review prompts. |
 | **system** | `datetime` | `DateTimeSkill` | `getCurrentDateTime` | System clock queries, timezone conversion, and timestamp generation. |
 | **system** | `docker` | `DockerSkill` | `dockerListContainers`, `dockerStartContainer`, `dockerStopContainer`, `dockerContainerLogs`, `dockerInspectContainer` | Docker container, image, volume, and network management. |
 | **system** | `general` | `GeneralSystemSkill` | `executeSessionCommand` | Safe sandbox command-line execution and local file operations. |

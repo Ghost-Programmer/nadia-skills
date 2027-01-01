@@ -1,0 +1,295 @@
+{
+  "program": "Scouts BSA (Scouting America)",
+  "reference_source": "Scouting America Guide to Advancement & Scouts BSA Requirements",
+  "eagle_age_cutoff_years": 18,
+  "ranks": [
+    {
+      "order": 1,
+      "id": "scout",
+      "name": "Scout",
+      "next_rank": "tenderfoot",
+      "tenure_months": 0,
+      "service_hours": 0,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 0,
+      "merit_badges_eagle": 0,
+      "requires_por": false,
+      "por_months": 0,
+      "requires_eagle_project": false,
+      "requires_bor": false,
+      "requires_scoutmaster_conference": true,
+      "key_focus": [
+        "Scout Oath, Law, Motto, Slogan, Outdoor Code",
+        "Patrol method and troop structure",
+        "Basic knots (square knot, two half-hitches, taut-line hitch)",
+        "Pocketknife safety and Personal Safety Awareness"
+      ]
+    },
+    {
+      "order": 2,
+      "id": "tenderfoot",
+      "name": "Tenderfoot",
+      "next_rank": "second-class",
+      "tenure_months": 0,
+      "service_hours": 1,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 0,
+      "merit_badges_eagle": 0,
+      "requires_por": false,
+      "por_months": 0,
+      "requires_eagle_project": false,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "time_gated_requirements": [
+        "tenderfoot-fitness"
+      ],
+      "key_focus": [
+        "First campout & tent pitching",
+        "Outdoor cooking & patrol meal cleanup",
+        "28-day personal fitness improvement plan (Req 6a-6c)",
+        "Basic first aid, poison plants, EDGE method"
+      ]
+    },
+    {
+      "order": 3,
+      "id": "second-class",
+      "name": "Second Class",
+      "next_rank": "first-class",
+      "tenure_months": 0,
+      "service_hours": 2,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 0,
+      "merit_badges_eagle": 0,
+      "requires_por": false,
+      "por_months": 0,
+      "requires_eagle_project": false,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "key_focus": [
+        "5 separate troop/patrol activities (3 overnight campouts)",
+        "5-mile hike with map and compass",
+        "Fire building, knife/ax/saw tools, wildlife identification",
+        "Beginner swim test & safe rescue methods",
+        "2 hours of approved service"
+      ]
+    },
+    {
+      "order": 4,
+      "id": "first-class",
+      "name": "First Class",
+      "next_rank": "star",
+      "tenure_months": 0,
+      "service_hours": 3,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 0,
+      "merit_badges_eagle": 0,
+      "requires_por": false,
+      "por_months": 0,
+      "requires_eagle_project": false,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "key_focus": [
+        "10 separate troop/patrol activities (6 overnight campouts)",
+        "Patrol cook duties & camp menu planning",
+        "1-mile orienteering course with map & compass",
+        "Timber hitch, clove hitch, square/shear/diagonal lashings",
+        "Swimmer test (100 yards) & line/reach rescues",
+        "3 hours of approved service"
+      ]
+    },
+    {
+      "order": 5,
+      "id": "star",
+      "name": "Star",
+      "next_rank": "life",
+      "tenure_months": 4,
+      "tenure_from_rank": "First Class",
+      "service_hours": 6,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 6,
+      "merit_badges_eagle": 4,
+      "requires_por": true,
+      "por_months": 4,
+      "requires_eagle_project": false,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "time_gated_requirements": [
+        "star-tenure"
+      ],
+      "key_focus": [
+        "Active 4 months as First Class Scout",
+        "6 merit badges (including at least 4 Eagle-required)",
+        "6 hours of approved service projects",
+        "4 months in an eligible Position of Responsibility"
+      ]
+    },
+    {
+      "order": 6,
+      "id": "life",
+      "name": "Life",
+      "next_rank": "eagle",
+      "tenure_months": 6,
+      "tenure_from_rank": "Star",
+      "service_hours": 6,
+      "conservation_hours_min": 3,
+      "conservation_rule": "At least 3 of the 6 service hours for Life must be conservation-related.",
+      "merit_badges_total": 11,
+      "merit_badges_eagle": 7,
+      "requires_por": true,
+      "por_months": 6,
+      "requires_eagle_project": false,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "time_gated_requirements": [
+        "life-tenure"
+      ],
+      "key_focus": [
+        "Active 6 months as Star Scout",
+        "11 merit badges total (including at least 7 Eagle-required)",
+        "6 hours of approved service (at least 3 conservation-related)",
+        "6 months in an eligible Position of Responsibility",
+        "Teach a younger scout using the EDGE method"
+      ]
+    },
+    {
+      "order": 7,
+      "id": "eagle",
+      "name": "Eagle",
+      "next_rank": "eagle-palm",
+      "tenure_months": 6,
+      "tenure_from_rank": "Life",
+      "service_hours": 0,
+      "conservation_hours_min": 0,
+      "merit_badges_total": 21,
+      "merit_badges_eagle": 14,
+      "requires_por": true,
+      "por_months": 6,
+      "requires_eagle_project": true,
+      "requires_bor": true,
+      "requires_scoutmaster_conference": true,
+      "time_gated_requirements": [
+        "eagle-tenure"
+      ],
+      "key_focus": [
+        "Active 6 months as Life Scout",
+        "21 merit badges total (all 14 Eagle-required categories + 7 electives)",
+        "6 months in an Eagle-eligible Position of Responsibility",
+        "Plan, develop, and give leadership to an Eagle Scout Service Project",
+        "Complete all requirements (including Scoutmaster Conference) before 18th birthday"
+      ]
+    }
+  ],
+  "eagle_palms": {
+    "badges_per_palm": 5,
+    "base_eagle_badges": 21,
+    "sequence": [
+      {
+        "cycle_position": 1,
+        "name": "Bronze Palm",
+        "extra_badges_multiple": 5
+      },
+      {
+        "cycle_position": 2,
+        "name": "Gold Palm",
+        "extra_badges_multiple": 10
+      },
+      {
+        "cycle_position": 3,
+        "name": "Silver Palm",
+        "extra_badges_multiple": 15
+      }
+    ],
+    "instant_palm_rule": "Additional merit badges earned before the Eagle Board of Review qualify for instant Eagle Palms awarded immediately upon earning Eagle (no 3-month wait).",
+    "post_eagle_tenure_months": 3,
+    "post_eagle_rule": "After the Eagle Board of Review, each additional Palm requires 3 months of active tenure, 5 additional merit badges, Scout spirit, and leadership before the 18th birthday."
+  },
+  "positions_of_responsibility": {
+    "star_and_life_eligible": [
+      "Patrol Leader",
+      "Assistant Senior Patrol Leader",
+      "Senior Patrol Leader",
+      "Troop Guide",
+      "Order of the Arrow Troop Representative",
+      "Den Chief",
+      "Scribe",
+      "Librarian",
+      "Historian",
+      "Quartermaster",
+      "Bugler",
+      "Junior Assistant Scoutmaster",
+      "Chaplain Aide",
+      "Instructor",
+      "Webmaster",
+      "Outdoor Ethics Guide"
+    ],
+    "eagle_eligible": [
+      "Patrol Leader",
+      "Assistant Senior Patrol Leader",
+      "Senior Patrol Leader",
+      "Troop Guide",
+      "Order of the Arrow Troop Representative",
+      "Den Chief",
+      "Scribe",
+      "Librarian",
+      "Historian",
+      "Quartermaster",
+      "Junior Assistant Scoutmaster",
+      "Chaplain Aide",
+      "Instructor",
+      "Webmaster",
+      "Outdoor Ethics Guide"
+    ],
+    "notes": "Bugler counts for Star and Life, but does NOT qualify as a Position of Responsibility for Eagle Scout rank."
+  },
+  "time_gated_clocks": {
+    "tenderfoot-fitness": {
+      "label": "Tenderfoot Req 6c — 28-Day Physical Fitness Plan",
+      "unit": "days",
+      "duration": 28,
+      "checkin_intervals_days": [7, 14, 21, 28],
+      "guidance": "Record baseline metrics on Day 0, follow the fitness plan for at least 30 days/4 weeks (minimum 28 days), and re-test showing improvement."
+    },
+    "personal-fitness": {
+      "label": "Personal Fitness MB Req 8 — 12-Week Fitness Program",
+      "unit": "days",
+      "duration": 84,
+      "checkin_intervals_days": [14, 28, 42, 56, 70, 84],
+      "guidance": "Log aerobic, strength, and flexibility workouts over 12 consecutive weeks with baseline, Week 4, Week 8, and Week 12 fitness assessments."
+    },
+    "family-life-chores": {
+      "label": "Family Life MB Req 3 — 90-Day Home Duties/Chores Chart",
+      "unit": "days",
+      "duration": 90,
+      "checkin_intervals_days": [15, 30, 45, 60, 75, 90],
+      "guidance": "Track at least five regular home duties/chores for 90 consecutive days and review progress with parent/guardian and counselor."
+    },
+    "personal-management-budget": {
+      "label": "Personal Management MB Req 2 — 13-Week Income & Expense Budget",
+      "unit": "days",
+      "duration": 91,
+      "checkin_intervals_days": [7, 21, 35, 49, 63, 77, 91],
+      "guidance": "Prepare a budget and record actual income, expenses, and savings for 13 consecutive weeks (91 days), then compare budget vs. actual."
+    },
+    "star-tenure": {
+      "label": "Star Rank Active & PoR Tenure (4 Months from First Class)",
+      "unit": "months",
+      "duration": 4,
+      "checkin_intervals_months": [1, 2, 3, 4],
+      "guidance": "Serve actively as a First Class Scout and hold an eligible Position of Responsibility for at least 4 months."
+    },
+    "life-tenure": {
+      "label": "Life Rank Active & PoR Tenure (6 Months from Star)",
+      "unit": "months",
+      "duration": 6,
+      "checkin_intervals_months": [2, 4, 5, 6],
+      "guidance": "Serve actively as a Star Scout and hold an eligible Position of Responsibility for at least 6 months."
+    },
+    "eagle-tenure": {
+      "label": "Eagle Rank Active & PoR Tenure (6 Months from Life)",
+      "unit": "months",
+      "duration": 6,
+      "checkin_intervals_months": [2, 4, 5, 6],
+      "guidance": "Serve actively as a Life Scout and hold an Eagle-eligible Position of Responsibility for at least 6 months prior to the 18th birthday."
+    }
+  }
+}
